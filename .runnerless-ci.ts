@@ -1,7 +1,6 @@
-import { configuration } from "runnerless/v1";
+import { workflow } from "runnerless/v1";
 
-export function configure(): void {
-  configuration.titlePolicy();
-}
+const program = workflow().titlePolicy();
 
-export function run(): void {}
+export function configure(): void { program.configure(); }
+export function run(): void { program.run(); }
